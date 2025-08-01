@@ -1,0 +1,54 @@
+.DS_Store
+
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+!application/*/.htaccess
+
+composer.lock
+tests/mocks/database/ci_test.sqlite
+
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+/vendor/
+
+# IDE Files
+#-------------------------
+/nbproject/
+.idea/*
+
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+/tests/tests/
+/tests/results/
+
+# ❌ Ignore sensitive & auto-generated stuff
+
+# CodeIgniter cache/logs
+application/cache/*
+application/logs/*
+
+# Uploaded images/logos
+assets/logo_toko/
+assets/foto_produk/
+assets/uploads/
+
+# Ignore DB config & API keys
+application/config/database.php
+.env
+
+# OS / editor files
+*.DS_Store
+*.log
+
+# Composer vendor if used
+vendor/
